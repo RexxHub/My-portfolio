@@ -1,8 +1,8 @@
-# REXVA CBT V1.3.0
+# REXVA CBT V1.4.0
 ## Computer-Based Testing System
 
 **Application:** REXVA CBT  
-**Version:** 1.3.0  
+**Version:** 1.4.0  
 **Platform:** Windows  
 **Connectivity:** Offline and local wireless (Wi-Fi) network, subject to network configuration  
 **Default local address:** `http://localhost:5000/login`
@@ -199,7 +199,7 @@ Stop making changes to the application and database. Check the configured data l
 ## 10. Version Information
 
 **Product:** REXVA CBT  
-**Version:** 1.3.0  
+**Version:** 1.4.0  
 **Application type:** Windows executable  
 **Local login address:** `http://localhost:5000/login`  
 **Network access:** Local Wi-Fi access, subject to configuration
@@ -229,6 +229,6 @@ Do not replace the production database with a blank database when installing an 
 
 ---
 
-**REXVA CBT V1.3.0**  
+**REXVA CBT V1.4.0**  
 *Reliable examination administration through local computer and wireless network access.*
 
